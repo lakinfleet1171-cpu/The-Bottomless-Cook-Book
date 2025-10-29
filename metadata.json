@@ -1,0 +1,7 @@
+{
+  "name": "The Bottomless Cookbook",
+  "description": "Find any recipe from the internet and download it as a beautifully formatted PDF. Powered by Gemini, your personal cookbook is now endless.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
